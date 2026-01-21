@@ -38,4 +38,4 @@ Tôi luôn sẵn sàng cho vị trí **Fresher Web Developer** hoặc các cơ h
 <a href="mailto:lamphan3107@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" height="30" /></a>
 
 ---
-<p align="center"><i>"Stay hungry, stay foolish."</i></p><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e31afda7-a0fb-4449-82e1-b19ced34e3eb" />
+<p align="center"><i>"Stay hungry, stay foolish."</i></p>
